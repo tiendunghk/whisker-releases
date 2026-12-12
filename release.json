@@ -1,0 +1,114 @@
+{
+  "version": "0.10.1",
+  "tag": "v0.10.1",
+  "published_at": "2026-12-08T07:57:56Z",
+  "url": "https://github.com/tiendunghk/whisker-releases/releases/tag/v0.10.1",
+  "assets": [
+    {
+      "name": "latest.json",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/latest.json",
+      "size": 6336,
+      "downloads": 15
+    },
+    {
+      "name": "Whisker_0.10.1_aarch64.app.tar.gz",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_aarch64.app.tar.gz",
+      "size": 14895552,
+      "downloads": 6
+    },
+    {
+      "name": "Whisker_0.10.1_aarch64.app.tar.gz.sig",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_aarch64.app.tar.gz.sig",
+      "size": 424,
+      "downloads": 4
+    },
+    {
+      "name": "Whisker_0.10.1_aarch64.dmg",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_aarch64.dmg",
+      "size": 14710772,
+      "downloads": 2
+    },
+    {
+      "name": "Whisker_0.10.1_amd64.AppImage",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_amd64.AppImage",
+      "size": 89037304,
+      "downloads": 2
+    },
+    {
+      "name": "Whisker_0.10.1_amd64.AppImage.sig",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_amd64.AppImage.sig",
+      "size": 440,
+      "downloads": 3
+    },
+    {
+      "name": "Whisker_0.10.1_amd64.deb",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_amd64.deb",
+      "size": 11301658,
+      "downloads": 2
+    },
+    {
+      "name": "Whisker_0.10.1_amd64.deb.sig",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_amd64.deb.sig",
+      "size": 432,
+      "downloads": 3
+    },
+    {
+      "name": "Whisker_0.10.1_x64-setup.exe",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x64-setup.exe",
+      "size": 7923345,
+      "downloads": 2
+    },
+    {
+      "name": "Whisker_0.10.1_x64-setup.exe.sig",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x64-setup.exe.sig",
+      "size": 440,
+      "downloads": 3
+    },
+    {
+      "name": "Whisker_0.10.1_x64.app.tar.gz",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x64.app.tar.gz",
+      "size": 15193995,
+      "downloads": 3
+    },
+    {
+      "name": "Whisker_0.10.1_x64.app.tar.gz.sig",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x64.app.tar.gz.sig",
+      "size": 424,
+      "downloads": 3
+    },
+    {
+      "name": "Whisker_0.10.1_x64.dmg",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x64.dmg",
+      "size": 15051316,
+      "downloads": 2
+    },
+    {
+      "name": "Whisker_0.10.1_x64.msi",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x64.msi",
+      "size": 10338304,
+      "downloads": 2
+    },
+    {
+      "name": "Whisker_0.10.1_x64.msi.sig",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x64.msi.sig",
+      "size": 440,
+      "downloads": 3
+    },
+    {
+      "name": "Whisker_0.10.1_x86_64.rpm",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x86_64.rpm",
+      "size": 11305261,
+      "downloads": 2
+    },
+    {
+      "name": "Whisker_0.10.1_x86_64.rpm.sig",
+      "url": "https://github.com/tiendunghk/whisker-releases/releases/download/v0.10.1/Whisker_0.10.1_x86_64.rpm.sig",
+      "size": 436,
+      "downloads": 3
+    }
+  ],
+  "downloads": {
+    "total": 192,
+    "latest": 14
+  }
+}
